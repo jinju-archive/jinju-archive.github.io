@@ -376,7 +376,7 @@ SG = {
   'slug': 'richard-sorge', 'no': '007', 'title': 'Richard Sorge', 'ko': '리하르트 조르게',
   'note': ('Most photos are Wikimedia Commons files, public domain or Creative Commons as stated on each source page, including the 1941 Sorge telegram photos from the Yeltsin Presidential Library. '
            'Several places and objects are shown with present-day or stand-in photos. '
-           'Seven images taken from other websites have rights that are not settled; they are marked "Rights not settled" below. '
+           'Seven press and archive photos taken from other websites are used for news reporting and commentary; the rights holders are shown on each source page. '
            'Stock footage is illustrative and does not show the actual events. '
            'Licences are as stated on the source pages.'),
   'visuals': json.load(open('sg_visuals.json', encoding='utf-8')),
