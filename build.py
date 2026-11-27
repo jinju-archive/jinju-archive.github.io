@@ -479,6 +479,118 @@ SG = {
   ],
 }
 
+CC = {
+  'slug': 'cora-crippen', 'no': '008', 'title': '코라 크리펜 사건', 'ko': '',
+  'note': ('Most images are Wikimedia Commons files, public domain or Creative Commons as stated on each source page, plus pages of a 1920 trial record and two 1910 newspaper front pages from the Internet Archive. '
+           'Every image used has a licence recorded below; none is used under a news-reporting or commentary rationale. '
+           'Places, ships and objects are often shown with stand-in or present-day photos, and a few portraits are not from 1910; where the Commons page states public domain but the original source could not be confirmed, this is noted in the Licence column. '
+           'Stock footage is illustrative and does not show the actual events. '
+           'Licences are as stated on the source pages.'),
+  'visuals': json.load(open('cc_visuals.json', encoding='utf-8')),
+  'facts': [
+    ('Filson Young (ed.), The Trial of Hawley Harvey Crippen (Notable British Trials, 1920): trial testimony, statements and appendices; the main source for dates and quotations', 'https://archive.org/details/trialofhawleyhar00cripiala'),
+    ('Same book, full text (djvu), used to check page numbers and wording', 'https://archive.org/download/trialofhawleyhar00cripiala/trialofhawleyhar00cripiala_djvu.txt'),
+    ('Same book, second scan (Canadiana)', 'https://archive.org/details/cihm_74463'),
+    ('UK House of Commons, Hansard 1910-07-27: Dr Crippen (Offer of a Reward)', 'https://api.parliament.uk/historic-hansard/commons/1910/jul/27/dr-crippen-offer-of-a-reward'),
+    ('Literary Review: review of Hallie Rubenhold, Story of a Murder', 'https://literaryreview.co.uk/music-hall-ladies-detective-agency'),
+    ('London Review of Books: review of Rubenhold, Story of a Murder', 'https://www.lrb.co.uk/the-paper/v47/n09/ysenda-maxtone-graham/music-hall-lady-detectives'),
+    ('New Statesman: review of Rubenhold, Story of a Murder', 'https://www.newstatesman.com/culture/books/book-of-the-day/2025/03/the-murder-that-shocked-the-edwardians'),
+    ('Kirkus Reviews: Story of a Murder', 'https://kirkusreviews.com/book-reviews/hallie-rubenhold/story-of-a-murder/print'),
+    ('The Spectator: The dogged women on the trail of Dr Crippen', 'https://spectator.com/article/the-dogged-women-on-the-trail-of-dr-crippen/'),
+    ('Budapest Times: review of Story of a Murder', 'https://www.budapesttimes.hu/books/victim-emerges-from-the-shadows-cast-by-her-killer/'),
+    ('Shedunnit podcast: transcript of the Crippen episode (interview with Hallie Rubenhold)', 'https://www.shedunnitshow.com/thecrippenobsessiontranscript/'),
+    ('Wikipedia: Hawley Harvey Crippen (overview, cross-checked)', 'https://en.wikipedia.org/wiki/Hawley_Harvey_Crippen'),
+    ('Wikipedia: Ethel Le Neve (overview, cross-checked)', 'https://en.wikipedia.org/wiki/Ethel_Le_Neve'),
+    ('Wikipedia: Walter Dew (overview, cross-checked)', 'https://en.wikipedia.org/wiki/Walter_Dew'),
+    ('Wikipedia: Henry George Kendall (overview, cross-checked)', 'https://en.wikipedia.org/wiki/Henry_George_Kendall'),
+    ('Wikipedia: Lil Hawthorne (overview, cross-checked)', 'https://en.wikipedia.org/wiki/Lil_Hawthorne'),
+    ('Into the Limelight: John Nash', 'https://intothelimelight.org/tag/john-nash/'),
+    ('WGRD: The saga of Doctor Crippen', 'https://wgrd.com/saga-of-doctor-crippen/'),
+    ('Lois Elsden: Ethel Le Neve', 'https://loiselsden.com/2013/08/30/ethel-le-neve'),
+    ('Ocean Liners Magazine: murder duo captured on liner', 'https://oceanlinersmagazine.com/2020/07/31/murder-duo-captured-on-liner/'),
+    ('Ocean Liners Magazine: St. Paul radios ahead', 'https://oceanlinersmagazine.com/2020/11/15/st-paul-radios-ahead/'),
+    ('Early Radio History: Electrical Review, 1899 news', 'https://earlyradiohistory.us/1899news.htm'),
+    ('Wikipedia: SS Kaiser Wilhelm der Grosse', 'https://en.wikipedia.org/wiki/SS_Kaiser_Wilhelm_der_Grosse'),
+    ('History Today: The execution of Dr Crippen', 'https://www.historytoday.com/archive/execution-dr-crippen'),
+    ('Find a Grave: Cora Crippen', 'https://www.findagrave.com/memorial/6826014/cora-crippen'),
+    ('Deceased Online blog: burial register entry for Cora Crippen', 'https://deceasedonlineblog.blogspot.com/2019/11/international-day-for-elimination-of.html'),
+    ('Hektoen International: Forensic medicine and Sir Bernard Spilsbury', 'https://hekint.org/2023/06/26/forensic-medicine-and-sir-bernard-spilsbury/'),
+    ('The Scientist: Who killed Cora Crippen?', 'https://www.the-scientist.com/who-killed-cora-crippen-45856'),
+    ('Michigan State University: CSI East Lansing (2007)', 'https://msutoday.msu.edu/news/2007/csi-east-lansing--1/'),
+    ('Phys.org: MSU scientists turn tables on century-old case (2011)', 'https://phys.org/news/2011-01-msu-scientists-tables-century-old.html'),
+    ('University of Leicester: history of DNA fingerprinting', 'https://le.ac.uk/dna-fingerprinting/history'),
+    ('yourgenome: the dawn of DNA profiling', 'https://www.yourgenome.org/theme/the-dawn-of-dna-profiling-the-eureka-moment-that-revolutionised-crime-solving/'),
+    ('US National Library of Medicine: Visible Proofs, the Jeffreys case', 'https://www.nlm.nih.gov/visibleproofs/galleries/cases/jeffreys.html'),
+    ('ITV News: the day DNA fingerprinting convicted its first murderer', 'https://itv.com/news/central/2023-12-07/colin-pitchfork-the-day-dna-fingerprinting-convicted-its-first-murderer'),
+  ],
+  'sections': [
+    ('Single-source facts / 출처가 하나뿐인 사실',
+     'These statements in the narration rest on one source (or one line of reporting). They do not conflict with other records we found, so they are stated as facts, but they are not cross-checked. 아래 내용은 출처가 하나뿐이라 교차 확인하지 못했습니다.',
+     [('2장 1월 최후통첩: 코라가 친구에게 남편이 타자수와 끊지 않으면 자기 돈을 가지고 떠나겠다고 여러 번 말했다.',
+       'Ch. 2, the January ultimatum: Cora told a friend several times that she would leave with her own money unless her husband broke with his typist. Source: Young, preface p. xxiv, relaying an unnamed friend. Not in the trial testimony; no second source found.'),
+      ('6장 길드 친구들이 여러 번 스코틀랜드 야드를 찾아갔지만 경찰이 들어 주지 않았다.',
+       'Ch. 6: the guild friends went to Scotland Yard several times and were not listened to. Source: Hallie Rubenhold in the Shedunnit interview only.'),
+      ('13장 코라의 장례비는 길드 친구들이 모았다.',
+       "Ch. 13: the guild friends raised the money for Cora's funeral. Source: Rubenhold, Shedunnit interview only (her book was not read)."),
+      ('1장 코라가 브루클린의 가난한 공동주택에서 태어나 열여섯 무렵 하녀로 들어갔다.',
+       "Ch. 1: Cora was born in a poor Brooklyn tenement and went into service around sixteen. Source: Rubenhold's research as reported in reviews (Spectator, Budapest Times) and her interview; one author's account. The book itself was not read. Her mother's remarriage matches the trial record (p. 18)."),
+      ('1장 파업 중인 극장에서 야유를 받고 내려왔다.',
+       'Ch. 1: she was jeered off stage while performing at a theatre on strike. Source: Young, preface p. xx only.'),
+      ('3장 크리펜이 넥타이 색까지 아내가 골라 주는 대로 맸다.',
+       'Ch. 3: Crippen wore the ties his wife chose. Source: Mrs Harrison, a neighbour, as recorded by Young. One account.'),
+      ('6장 내시 부부가 스코틀랜드 야드의 프로스트 총경과 친구였다.',
+       'Ch. 6: John Nash and Lil Hawthorne were friends of Superintendent Frost of Scotland Yard. Source: English Wikipedia (Lil Hawthorne), citing Larson, Thunderstruck pp. 347-348, and the Rubenhold interview. The research notes counted these as two, but the Rubenhold account was not shown to be independent of the Larson-based one, so it is shown here as single.'),
+      ('8장 켄들 선장의 무선 전보 문구.',
+       "Ch. 8: the wording of Captain Kendall's wireless telegram. Only second-hand reprints were found; the narration uses the first clause only."),
+      ('12장 크리펜의 유언에 대한 이듬해 법원 판결(상속 불허).',
+       "Ch. 12: the court ruling the following year that Cora's estate could not pass through the murderer ([1911] P. 108). Source: Wikipedia only.")]),
+    ('Inferences and interpretations / 추론과 해석',
+     "These are somebody's reading of the evidence, not recorded fact. 아래는 누구의 추론인지 밝혀 둡니다.",
+     [('3장 크리펜이 계산적이고 사람을 끄는 매력으로 남을 속였고 수상한 사업을 옮겨 다녔다는 해석.',
+       "Ch. 3: that Crippen was a calculating man who relied on personal charm and moved between questionable business ventures. Historian Hallie Rubenhold's interpretation, known through reviews (Literary Review, Kirkus). The narration names her."),
+      ('4장 아내가 예금을 들고 떠나면 크리펜에게 남는 것이 없었다는 설명.',
+       'Ch. 4: that if his wife left with the savings, nothing would be left for Crippen. This is the motive theory Filson Young calls his third theory (preface pp. xxii-xxvi); the prosecution argued along similar lines. It is an inference.'),
+      ('7장 경찰이 묻기 시작한 이상 에설이 끝까지 버티지 못하리라고 크리펜이 걱정했다.',
+       "Ch. 7: that Crippen feared Ethel would not hold up under police questions. Filson Young's inference (preface p. xxviii), not a statement by Crippen.")]),
+    ('Claims by Crippen / 크리펜 본인의 주장',
+     'The narration reports these as his own claims, not as established facts. 대본에서도 「주장했습니다」로 썼습니다.',
+     [('3장 오래전부터 방을 따로 쓰며 남들 앞에서만 부부로 지냈다는 말(법정, 본인 증언 p. 88).',
+       'Ch. 3: that they had slept apart for years and kept up appearances (his trial testimony, p. 88).'),
+      ('4장 아내가 갈 남자가 있다며 걸핏하면 집을 나가겠다고 했다는 말(진술서 p. 37).',
+       'Ch. 4: that his wife often threatened to leave, saying she had a man she could go to (his statement, p. 37).'),
+      ('7장 1월 마지막 밤 아내가 떠나겠다고 했고 추문이 나지 않게 둘러대라고 했다는 이야기(진술서 p. 37).',
+       'Ch. 7: his second account, that she announced she was leaving and told him to cover for her (his statement, p. 37).'),
+      ('9장 명함의 글은 죽은 것처럼 꾸미려던 쪽지였다는 말(p. 91, 판사가 증거로 받지 않음).',
+       'Ch. 9: that the note about jumping overboard was a pretence (p. 91; the judge did not admit it as evidence).')]),
+    ('Where sources disagree or are unsettled / 어긋나거나 정해지지 않은 것',
+     '어긋나는 부분은 대본에서 빼거나 나란히 놓았습니다. The narration avoids stating the contested detail, or presents both sides.',
+     [('듀 경감이 「수사는 사실상 끝났었다」고 Young에게 한 말과 법정의 「만족스럽지 않았다」(p. 44).',
+       'Dew told Young the inquiry had effectively ended; in court he said he was not satisfied (p. 44). The narration gives only the action: a missing-person notice the next day.'),
+      ('코라의 출생 연도(1873년 설과 1876년 무렵 설)와 크리펜을 만난 나이(19세와 17세).',
+       "Cora's birth year (1873 per Rubenhold, about 1876 per Crippen's statement) and her age when they met (19 or 17). The narration gives neither."),
+      ('코라의 매장일(10월 10일과 11일).',
+       "Cora's burial date (10 or 11 October). The narration says a week before the trial."),
+      ('2007년 미시간 주립대 디엔에이 연구.',
+       'The 2007 Michigan State DNA study. One 100-year-old slide; the researchers could not say who the remains were, and the poison, pyjamas and jewellery are not explained by the result. Both sides are given without a verdict.'),
+      ('1889년 이후 첫 현상금.',
+       'The reward: the statement that it was the first in 21 years rests on Hansard, where the last reward is dated 1889; the exact wording there is "the Secretary of State believes".')]),
+    ('Not confirmed / 확인하지 못한 것',
+     'Things we looked for and could not settle.',
+     [('프로스트 총경의 영어 철자.',
+       "Spelling of the superintendent's name. The research files give only the Korean 프로스트 and the first name Frank. The spelling Frank Froest was confirmed only on English Wikipedia (Lil Hawthorne: personal friends of Scotland Yard Superintendent Frank Froest). It is not in the research files or the trial record we read, so treat it as a single-source spelling."),
+      ('내시 부부가 스코틀랜드 야드에서 무엇을 말했는지.',
+       'What the Nashes told Scotland Yard or Dew. No record found, and the narration does not say.'),
+      ('체포 순간의 사진, 길드 친구들과 르 네브 단독의 자유 이용 사진.',
+       'No freely licensed photo of the arrest, of the guild friends, or of Ethel Le Neve alone was found; the video uses stand-in images for these.')]),
+  ],
+  'prod': [
+    'Korean narration: AI voice. English audio track and English subtitles are also provided',
+    'Stock footage: illustrative only, does not show the actual events',
+    'Music: "Lightless Dawn" by Kevin MacLeod (<a href="https://incompetech.com">incompetech.com</a>), licensed under <a href="http://creativecommons.org/licenses/by/4.0/">Creative Commons: By Attribution 4.0</a>',
+    'Maps, timelines and title cards: made by Jinju Archive',
+  ],
+}
+
 def episode(ep):
     rows = []
     for c in (json.load(open(ep['commons'])) if 'commons' in ep else []):
@@ -497,12 +609,15 @@ def episode(ep):
             f'<table><thead><tr><th>Shown</th><th>Licence</th><th>Author / source</th><th>Source page</th></tr></thead><tbody>{"".join(rows)}</tbody></table>'
             f'<h2>Fact sources</h2><p class="note">Facts in the narration were cross-checked against at least two sources wherever possible; a few details rest on a single report. Where sources disagree, the narration uses the safer wording.</p><ul>{facts}</ul>'
             f'<h2>Production</h2><ul>{prod}</ul>')
+    for head, note, items in ep.get('sections', []):
+        body += (f'<h2>{E(head)}</h2><p class="note">{E(note)}</p><ul>'
+                 + ''.join(f'<li>{E(k)}<br>{E(e)}</li>' for k, e in items) + '</ul>')
     os.makedirs(ep['slug'], exist_ok=True)
     open(os.path.join(ep['slug'], 'index.html'), 'w', encoding='utf-8').write(
-        page(f'{ep["no"]} {ep["title"]}', 'JINJU ARCHIVE · SOURCES', f'{ep["ko"]} · 출처와 자료 목록', body))
-    return f'<li><a href="{ep["slug"]}/">{E(ep["no"])} {E(ep["title"])}</a> · {E(ep["ko"])}</li>'
+        page(f'{ep["no"]} {ep["title"]}', 'JINJU ARCHIVE · SOURCES', (f'{ep["ko"]} · 출처와 자료 목록' if ep['ko'] else '출처와 자료 목록 · Sources'), body))
+    return f'<li><a href="{ep["slug"]}/">{E(ep["no"])} {E(ep["title"])}</a>' + (f' · {E(ep["ko"])}' if ep['ko'] else '') + '</li>'
 
-items = ''.join(episode(ep) for ep in (GSK, PH, HS, ET, AZ, KP, SG))
+items = ''.join(episode(ep) for ep in (GSK, PH, HS, ET, AZ, KP, SG, CC))
 open('index.html', 'w', encoding='utf-8').write(page('Jinju Archive', 'SOURCES', '진주 아카이브 영상의 출처와 자료 목록',
     f'<h2>Episodes</h2><ul>{items}</ul><p class="note">Each page lists the photos, documents, footage and articles used in that video.</p>'))
 print('built')
